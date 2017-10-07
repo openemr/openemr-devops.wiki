@@ -1,3 +1,4 @@
+```
 AWS Appliance notes:
 
 Current appliance ami-7a8e4d00
@@ -26,3 +27,4 @@ Smallest recommended instance size: t2.small
 shell into instance
 sudo /root/appliance-unlock.sh <new-password>
 hit OpenEMR:80, confirm new password
+```
