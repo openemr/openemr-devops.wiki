@@ -35,5 +35,6 @@ verify recovery process functions
 Debug:
 
 In EC2 or Lightsail, create a *new* SSH key, one you *won't* mind giving away to a developer so we can get into your instance and try to reproduce issues.
+We'll want a copy of /tmp/lightsail-launch.sh .
 If you encounter an issue, remember you can stop the instance or snapshot it until a developer can look at it.
 ```
