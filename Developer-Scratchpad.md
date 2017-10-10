@@ -1,7 +1,7 @@
 ```
 AWS Appliance notes:
 
-Current appliance ami-7a8e4d00
+Current appliance ami-9ea76be4
 Do all testing in us-east-1 (N. Virginia)
 
 Create:
