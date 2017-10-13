@@ -12,7 +12,7 @@ login: ubuntu
 run Lightsail install sequence (launch.sh -s 0)
 manually lock DB (should make script-fragment for that)
 hit OpenEMR:80, confirm lock
-clear authorized keys file
+DELETE authorized keys file (clearing it won't pass a scan)
 shutdown
 export AMI
 force image public
