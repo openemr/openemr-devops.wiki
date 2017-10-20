@@ -13,6 +13,22 @@ run Lightsail install sequence (launch.sh -s 0)
 manually lock DB (should make script-fragment for that)
 hit OpenEMR:80, confirm lock
 clear authorized keys from users ubuntu *and root*
+
+future on-boot script
+--
+#!/bin/bash
+if [ -f /etc/appliance-unlocked ]; then
+  exit 0
+fi
+
+# password reset
+/root/appliance-unlock.sh $(curl http://169.254.169.254/latest/meta-data/instance-id)
+# key reset
+docker exec -it $(docker ps | grep openemr | cut -f 1 -d " ") rm -rf /etc/ssl/private/*
+docker restart singleserver_openemr_1
+touch /etc/appliance-unlocked
+--
+
 shutdown
 export AMI
 force image public
