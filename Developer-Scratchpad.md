@@ -1,13 +1,12 @@
 ```
 AWS Appliance notes:
 
-Current appliance ami-9ea76be4 (posted 2017-10-09 2005 CDT)
+Current appliance ami-553ce32f (posted 2017-10-20 2209 CDT)
 Do all testing in us-east-1 (N. Virginia)
 
 Create:
 
-Generate Ubuntu 16.04 instance, 50 gigs SSD
- - try 10 next time, see if AMI import resizing works in best case
+Generate Ubuntu 16.04 instance
 login: ubuntu
 run Lightsail install sequence (launch.sh -s 0)
 utilities/ami-lock.sh
