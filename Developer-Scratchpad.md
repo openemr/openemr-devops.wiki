@@ -35,3 +35,19 @@ In EC2 or Lightsail, create a *new* SSH key, one you *won't* mind giving away to
 We'll want a copy of /tmp/launch.sh .
 If you encounter an issue, remember you can stop the instance or snapshot it until a developer can look at it.
 ```
+
+```
+AWS CFN Stack notes
+
+wip-aws-mktplace, so...
+
+cd /root
+curl -L https://raw.githubusercontent.com/openemr/openemr-devops/wip-aws-mktplace/stacks/AWS-mktplace/ami-build.sh > bootstrap.sh
+chmod a+x bootstrap.sh
+./bootstrap.sh -b wip-aws-mktplace
+rm bootstrap.sh
+/root/openemr-devops/stacks/AWS-mktplace/ami-seal.sh
+
+then create ami, encode into stack document
+
+```
