@@ -1,7 +1,7 @@
 ```
 AWS Appliance notes:
 
-Current appliance ami-553ce32f (posted 2017-10-20 2209 CDT)
+Current appliance ami-3f1cb045 (posted 2017-10-30 2017 CDT)
 Do all testing in us-east-1 (N. Virginia)
 
 Create:
